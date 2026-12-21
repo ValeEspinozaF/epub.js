@@ -20,6 +20,65 @@
   },
   {
     "type": "dir",
+    "name": "Apothecary Diaries",
+    "path": "_books/Apothecary Diaries",
+    "files": [
+      {
+        "name": "The Apothecary Diaries - Volumen 01 - Natsu Hyuuga.epub",
+        "path": "_books/Apothecary Diaries/The Apothecary Diaries - Volumen 01 - Natsu Hyuuga.epub"
+      },
+      {
+        "name": "The Apothecary Diaries - Volumen 02 - Natsu Hyuuga.epub",
+        "path": "_books/Apothecary Diaries/The Apothecary Diaries - Volumen 02 - Natsu Hyuuga.epub"
+      },
+      {
+        "name": "The Apothecary Diaries - Volumen 03 - Natsu Hyuuga.epub",
+        "path": "_books/Apothecary Diaries/The Apothecary Diaries - Volumen 03 - Natsu Hyuuga.epub"
+      },
+      {
+        "name": "The Apothecary Diaries - Volumen 04 - Natsu Hyuuga.epub",
+        "path": "_books/Apothecary Diaries/The Apothecary Diaries - Volumen 04 - Natsu Hyuuga.epub"
+      },
+      {
+        "name": "The Apothecary Diaries - Volumen 05 - Natsu Hyuuga.epub",
+        "path": "_books/Apothecary Diaries/The Apothecary Diaries - Volumen 05 - Natsu Hyuuga.epub"
+      },
+      {
+        "name": "The Apothecary Diaries - Volumen 06 - Natsu Hyuuga.epub",
+        "path": "_books/Apothecary Diaries/The Apothecary Diaries - Volumen 06 - Natsu Hyuuga.epub"
+      },
+      {
+        "name": "The Apothecary Diaries - Volumen 07 - Natsu Hyuuga.epub",
+        "path": "_books/Apothecary Diaries/The Apothecary Diaries - Volumen 07 - Natsu Hyuuga.epub"
+      },
+      {
+        "name": "The Apothecary Diaries - Volumen 08 - Natsu Hyuuga.epub",
+        "path": "_books/Apothecary Diaries/The Apothecary Diaries - Volumen 08 - Natsu Hyuuga.epub"
+      },
+      {
+        "name": "The Apothecary Diaries - Volumen 09 - Natsu Hyuuga.epub",
+        "path": "_books/Apothecary Diaries/The Apothecary Diaries - Volumen 09 - Natsu Hyuuga.epub"
+      },
+      {
+        "name": "The Apothecary Diaries - Volumen 10 - Natsu Hyuuga.epub",
+        "path": "_books/Apothecary Diaries/The Apothecary Diaries - Volumen 10 - Natsu Hyuuga.epub"
+      },
+      {
+        "name": "The Apothecary Diaries - Volumen 11 - Natsu Hyuuga.epub",
+        "path": "_books/Apothecary Diaries/The Apothecary Diaries - Volumen 11 - Natsu Hyuuga.epub"
+      },
+      {
+        "name": "The Apothecary Diaries - Volumen 12 - Natsu Hyuuga.epub",
+        "path": "_books/Apothecary Diaries/The Apothecary Diaries - Volumen 12 - Natsu Hyuuga.epub"
+      },
+      {
+        "name": "The Apothecary Diaries - Volumen 13 - Natsu Hyuuga.epub",
+        "path": "_books/Apothecary Diaries/The Apothecary Diaries - Volumen 13 - Natsu Hyuuga.epub"
+      }
+    ]
+  },
+  {
+    "type": "dir",
     "name": "Gary Paulsen",
     "path": "_books/Gary Paulsen",
     "files": [
